@@ -101,8 +101,8 @@ I consistently practice algorithmic problem-solving, with particular interest in
 
 | Platform | Résumé-reported achievement | Official record |
 | :--- | :--- | :--- |
-| LeetCode | 900+ solved · ~1700 contest rating | [Solved problems, rating and badges](https://leetcode.com/u/IHihugfgUY/) |
-| Codeforces | Pupil · 400+ solved | [Rating graph, contests and submissions](https://codeforces.com/profile/ghshsour) |
+| LeetCode | 1,002 solved (201 Hard) · 1,689 contest rating · top 15.14% | [Solved problems, rating and badges](https://leetcode.com/u/IHihugfgUY/) |
+| Codeforces | Pupil · 1,267 rating · 1,295 peak | [Rating graph, contests and submissions](https://codeforces.com/profile/ghshsour) |
 
 <a href="https://leetcode.com/u/IHihugfgUY/"><img src="https://leetcard.jacoblin.cool/IHihugfgUY?theme=light&amp;font=Inter&amp;ext=contest" alt="External LeetCode statistics card" width="480" /></a>
 
@@ -112,7 +112,9 @@ I consistently practice algorithmic problem-solving, with particular interest in
 
 [**Public GitHub profile**](https://github.com/TopoVista) · [Repositories](https://github.com/TopoVista?tab=repositories)
 
-*Cards are external visualizations, not screenshots; official profiles are authoritative for current counts and earned badges.*
+**LeetCode snapshot (8 December 2026):** 307 Easy, 494 Medium, 201 Hard; 14 badges (including the 200 Days Badge 2026); 310 active days, 173-day maximum streak and 1,292 submissions over the preceding year.
+
+*Statistics are from supplied profile captures. Cards are external visualizations, not screenshots; official profiles are authoritative for current counts and badges.*
 
 **Also exploring:** [Nano-Pass Compiler (C++)](https://github.com/TopoVista/nano-pass-compiler) · [Algorithm practice](https://github.com/TopoVista/GOOD-LEETCODE-QUESTIONS)
 
