@@ -8,6 +8,7 @@
   Building **retrieval-driven AI products, context-aware agents, and reliable software systems**.
 
   <p>
+    <a href="https://souradeep-engineering-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-152F2B?style=for-the-badge&amp;logo=vercel&amp;logoColor=white" alt="Engineering portfolio" /></a>
     <a href="mailto:souradeepghosh608@gmail.com"><img src="https://img.shields.io/badge/Email-0E8B81?style=for-the-badge&logo=gmail&logoColor=white" alt="Email Souradeep" /></a>
     <a href="https://www.linkedin.com/in/souradeepgh608/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
     <a href="https://codeforces.com/profile/ghshsour"><img src="https://img.shields.io/badge/Codeforces-192A56?style=for-the-badge&logo=codeforces&logoColor=white" alt="Codeforces profile" /></a>
@@ -18,6 +19,8 @@
 </div>
 
 ---
+
+[**Explore my engineering portfolio →**](https://souradeep-engineering-portfolio.vercel.app/) — interactive case studies, project evidence, experience and résumé.
 
 ## Hello, I'm Souradeep
 
@@ -62,9 +65,9 @@ Designed retrieval and verification workflows around source material, extracted 
 
 [**Source**](https://github.com/TopoVista/trustlens) · [**Architecture**](https://github.com/TopoVista/trustlens/blob/main/docs/architecture.md) · [**Verification design**](https://github.com/TopoVista/trustlens/blob/main/docs/INTELLIGENCE_GRAPH.md)
 
-### 03 — [Decision Intelligence Agent](https://github.com/TopoVista/Ask-Database-Analyst-Agent) · Agentic AI & full-stack SWE
+### 03 — [MetricTrace](https://github.com/TopoVista/Ask-Database-Analyst-Agent) · Agentic AI & full-stack SWE
 
-**A full-stack analytics system that converts natural-language questions into multi-step database investigations.**
+**A full-stack analytics system for reproducible, evidence-backed database investigations and metric replay.**
 
 Coordinates intent detection, planning, SQL generation and correction, database operations, statistical analysis, and dashboard creation. Separates deterministic analytical steps from optional LLM-powered reasoning.
 
@@ -94,19 +97,38 @@ I consistently practice algorithmic problem-solving, with particular interest in
   <a href="https://github.com/TopoVista/DSA"><img src="https://img.shields.io/badge/GitHub-DSA%20Practice-24292F?style=flat-square&logo=github&logoColor=white" alt="DSA practice repository" /></a>
 </p>
 
+### Public coding activity
+
+| Platform | Résumé-reported achievement | Official record |
+| :--- | :--- | :--- |
+| LeetCode | 900+ solved · ~1700 contest rating | [Solved problems, rating and badges](https://leetcode.com/u/IHihugfgUY/) |
+| Codeforces | Pupil · 400+ solved | [Rating graph, contests and submissions](https://codeforces.com/profile/ghshsour) |
+
+<a href="https://leetcode.com/u/IHihugfgUY/"><img src="https://leetcard.jacoblin.cool/IHihugfgUY?theme=light&amp;font=Inter&amp;ext=contest" alt="External LeetCode statistics card" width="480" /></a>
+
+### GitHub contribution activity
+
+<a href="https://github.com/TopoVista#contribution-activity"><img src="https://ghchart.rshah.org/216e39/TopoVista" alt="Third-party public GitHub contribution calendar" width="100%" /></a>
+
+[**Public GitHub profile**](https://github.com/TopoVista) · [Repositories](https://github.com/TopoVista?tab=repositories)
+
+*Cards are external visualizations, not screenshots; official profiles are authoritative for current counts and earned badges.*
+
 **Also exploring:** [Nano-Pass Compiler (C++)](https://github.com/TopoVista/nano-pass-compiler) · [Algorithm practice](https://github.com/TopoVista/GOOD-LEETCODE-QUESTIONS)
 
 ---
 
 ## Internship experience
 
-I've worked with AI-focused teams on engineering problems across **LLM workflows, machine-learning experimentation, data processing, and full-stack product development**.
+Two AI engineering internships across full-stack delivery, backend systems, applied machine learning and retrieval-driven AI.
 
-- **Applied AI:** Contributed to agentic workflows, retrieval-based applications, structured document extraction, and model-evaluation activities.
-- **Model engineering:** Explored model adaptation, preprocessing, training and inference workflows, and GPU-oriented experimentation.
-- **Software engineering:** Worked across backend services, frontend interfaces, integrations, and data-centric application workflows.
+**Sovereign Cognitive Twin — Full-Stack & AI Engineering Intern (Aug–Oct 2026)**  
+Co-developed an AI-enabled MVP in a small team; contributed across frontend and backend integration, data ingestion, APIs and persistence. Developed leakage-aware ML experiments, evaluated document AI approaches, and collaborated with subject-matter experts on validation criteria.
 
-*Descriptions are intentionally high-level to respect internal product and implementation confidentiality.*
+**Infocion Inc. — AI Engineering Intern (May–Jul 2026)**  
+Contributed to retrieval-driven AI services, agent orchestration, tool calling, structured outputs and multiple model-provider integrations. Investigated model adaptation and privacy-aware evaluation techniques.
+
+*Internal products, client information and proprietary implementation details are intentionally omitted. Model adaptation was investigated, not claimed as completed production fine-tuning.*
 
 ## Engineering toolkit
 
